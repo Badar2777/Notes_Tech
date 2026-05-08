@@ -14,7 +14,7 @@ export default function PendingApproval() {
 
         <h1 className="text-3xl font-bold text-white mb-3">Awaiting Admin Approval</h1>
         <p className="text-gray-400 leading-relaxed mb-8">
-          Your email has been verified successfully! Your account is now in the review queue.
+          Your account has been created successfully! It is now in the review queue.
           An admin will approve your account shortly. You'll receive an email notification once approved.
         </p>
 
@@ -24,7 +24,6 @@ export default function PendingApproval() {
           <div className="space-y-3">
             {[
               { label: 'Account Created', done: true },
-              { label: 'Email Verified', done: true },
               { label: 'Admin Approval', done: false, active: true },
               { label: 'Access Dashboard', done: false },
             ].map(({ label, done, active }) => (

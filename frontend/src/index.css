@@ -55,7 +55,6 @@
   .badge-approved { @apply badge bg-emerald-500/20 text-emerald-400; border: 1px solid rgba(16,185,129,0.3); }
   .badge-denied   { @apply badge bg-red-500/20 text-red-400; border: 1px solid rgba(239,68,68,0.3); }
   .badge-suspended{ @apply badge bg-orange-500/20 text-orange-400; border: 1px solid rgba(249,115,22,0.3); }
-  .badge-unverified{ @apply badge bg-gray-500/20 text-gray-400; border: 1px solid rgba(107,114,128,0.3); }
   .badge-open     { @apply badge bg-blue-500/20 text-blue-400; border: 1px solid rgba(59,130,246,0.3); }
   .badge-answered { @apply badge bg-emerald-500/20 text-emerald-400; border: 1px solid rgba(16,185,129,0.3); }
   .sidebar-link {

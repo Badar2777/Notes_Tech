@@ -24,11 +24,7 @@ export default function Login() {
       navigate(data.user.role === 'admin' ? '/admin' : '/dashboard');
     } catch (err) {
       const msg = err.response?.data?.message || 'Login failed.';
-      const userId = err.response?.data?.userId;
-      if (msg.includes('verify')) {
-        toast.error(msg);
-        navigate('/verify-otp', { state: { userId, email: form.email } });
-      } else if (msg.includes('approval') || msg.includes('pending')) {
+      if (msg.includes('approval') || msg.includes('pending')) {
         toast(msg, { icon: '⏳' });
         navigate('/pending');
       } else {

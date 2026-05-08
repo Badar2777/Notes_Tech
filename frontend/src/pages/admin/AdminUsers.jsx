@@ -4,7 +4,6 @@ import { Users, Check, Ban, Search } from 'lucide-react';
 import api from '../../utils/api';
 
 const statusBadge = {
-  unverified: 'badge-unverified',
   pending: 'badge-pending',
   approved: 'badge-approved',
   suspended: 'badge-suspended',

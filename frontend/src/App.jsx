@@ -4,7 +4,6 @@ import { AuthProvider, useAuth } from './context/AuthContext';
 
 // Auth pages
 import SignUp from './pages/auth/SignUp';
-import VerifyOTP from './pages/auth/VerifyOTP';
 import Login from './pages/auth/Login';
 import PendingApproval from './pages/auth/PendingApproval';
 
@@ -45,7 +44,6 @@ function AppRoutes() {
 
       {/* Auth */}
       <Route path="/signup" element={<GuestRoute><SignUp /></GuestRoute>} />
-      <Route path="/verify-otp" element={<GuestRoute><VerifyOTP /></GuestRoute>} />
       <Route path="/login" element={<GuestRoute><Login /></GuestRoute>} />
       <Route path="/pending" element={<PendingApproval />} />
 

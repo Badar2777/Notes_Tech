@@ -18,8 +18,8 @@ export default function SignUp() {
     setLoading(true);
     try {
       const { data } = await api.post('/auth/signup', form);
-      toast.success('OTP sent to your email!');
-      navigate('/verify-otp', { state: { userId: data.userId, email: form.email } });
+      toast.success('Account created! Awaiting admin approval.');
+      navigate('/pending');
     } catch (err) {
       toast.error(err.response?.data?.message || 'Signup failed.');
     } finally {

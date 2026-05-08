@@ -32,15 +32,11 @@ const userSchema = new mongoose.Schema(
       enum: ['user', 'admin'],
       default: 'user',
     },
-    // unverified → pending → approved / suspended
+    // pending → approved / suspended
     status: {
       type: String,
-      enum: ['unverified', 'pending', 'approved', 'suspended'],
-      default: 'unverified',
-    },
-    otp: {
-      code: { type: String },
-      expiresAt: { type: Date },
+      enum: ['pending', 'approved', 'suspended'],
+      default: 'pending',
     },
   },
   { timestamps: true }
