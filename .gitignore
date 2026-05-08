@@ -22,3 +22,15 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+
+# Vercel
+.vercel
+
+# Uploads (local only — use cloud storage in production)
+backend/uploads/*
+!backend/uploads/.gitkeep

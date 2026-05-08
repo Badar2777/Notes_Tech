@@ -203,7 +203,7 @@ export default function Notes() {
             </div>
             <div className="flex-1 rounded-b-2xl overflow-hidden">
               <iframe
-                src={`${import.meta.env.VITE_API_URL}/notes/${viewingNote._id}/view`}
+                src={`${import.meta.env.VITE_API_URL || (import.meta.env.PROD ? '/api' : 'http://localhost:5000/api')}/notes/${viewingNote._id}/view`}
                 className="w-full h-full"
                 title={viewingNote.title}
               />
